@@ -1,0 +1,11 @@
+# Godot cache & temporary files
+.godot/
+*.tmp
+*.log
+~*.dll
+~*.so
+~*.dylib
+
+# OS files
+.DS_Store
+Thumbs.db
